@@ -1,4 +1,4 @@
-# shopzone-api — Backend for ShopZone
+# shopzone-api : Backend for ShopZone
 
 > Node.js + Express + MySQL REST API
 
